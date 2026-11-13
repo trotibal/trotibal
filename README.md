@@ -1,53 +1,49 @@
-# Senior Front-End Developer
+# Dragos Ilie
 
-12+ years of experience building websites and web applications, with a focus on precise UI implementation, reusable components, accessibility, and improving existing codebases.
+## Senior Engineer | AI focused
 
-**React · Next.js · Vue · TypeScript · GraphQL · Node.js**
+12+ years of commercial experience building travel, commerce and content applications. I take frontend projects from initial architecture and reusable components through API integration, release and ongoing support. I also build across the stack: Market Atlas brings together my work on application architecture, serverless APIs, PostgreSQL, data integrations and deployment.
 
 Based in Romania. Open to remote permanent and contract roles with EU and US teams.
 
-## Case studies
+I use Claude and GPT daily for implementation and code investigation, supported by code review, focused regression tests and browser checks.
 
-- [Travel Department / Outbounder](case-studies/travel-department.md) - shared UI, brand implementation, and mobile viewport debugging.
-- [Munster Bovine](case-studies/munster-bovine.md) - API-driven catalogue search and profile-selection interfaces.
+## Featured project: Market Atlas
 
-## Code sample
+**[market-atlas.net](https://market-atlas.net/)** — independently designed and developed stock and cryptocurrency analytics application, under active development.
 
-[Fieldwork - live demo](https://trotibal-fieldwork.netlify.app) · [Source code](https://github.com/trotibal/short-demo)
+I own the product decisions, frontend, backend services, database design, external integrations and deployment.
 
-A React and TypeScript catalogue with fictional data, content loaders, reusable components, SCSS, and tests for filtering, sorting, pagination, and keyboard interaction.
+- **Application and visualisation:** React, Next.js App Router and TypeScript, with D3 heatmaps, searchable watchlists, benchmarks, earnings calendars and candlestick charts using TradingView Lightweight Charts.
+- **Accounts and data integrity:** Netlify Identity, authenticated serverless APIs and Neon PostgreSQL. User-scoped watchlists and preferences sync across devices, with SQL migrations and optimistic concurrency checks to reject conflicting updates.
+- **Data pipelines:** market-data providers, SEC filings and news feeds, with request batching, pacing, caching and explicit timestamps, missing-data states and coverage information.
+- **Background processing:** scheduled research scanners and signed workers, with database claims to prevent duplicate execution and market-session-aware scheduling.
+- **Calculation logic:** separate modules for trend, volatility and historical scenario replay, with deterministic regression cases for costs, price gaps, missing data and signal-time inputs.
+- **Quality and accessibility:** unit tests and Playwright browser coverage for account synchronisation, charts, mobile layouts and access controls; axe-core checks, keyboard-operable heatmaps, dialog focus management and an accessible chart-data alternative.
 
-## Selected professional experience
+## Selected commercial work
 
-My professional work includes frontend contributions to client and employer projects:
+Delivered with employer and client teams. My responsibilities are described below; most commercial source code is in private repositories.
 
-### Travel Department / Outbounder / BT
+| Project | My work |
+| --- | --- |
+| [Travel Department](https://www.traveldepartment.ie/) · [Outbounder](https://www.outbounder.ie/) · [Belfast Telegraph Travel](https://bt.traveldepartment.co.uk/) | Built the original React/Next.js frontend, then developed shared TypeScript components and brand themes across six applications. Extended holiday search, booking state and customer interfaces with backend teams. |
+| [Matheson](https://www.matheson.com/) | Built the Next.js App Router frontend from initial setup, with headless WordPress, GraphQL, Algolia and reusable editorial templates. Resolved interaction issues across touch, keyboard and mouse input. |
+| [Munster Bovine](https://www.munsterbovine.ie/) | Created the initial frontend prototype and template foundation; later improved the React catalogue with API-driven search, filters, pagination and remembered preferences. |
+| [Merrion Gold](https://www.merriongold.ie/) | Built the Next.js storefront frontend and commerce interfaces with backend developers. Added a Recharts pricing dashboard with configurable views, refresh controls and export. |
+| [Fine Software](https://www.finesoftware.eu/) | Built Vue.js/Laravel Blade purchasing, account and licensing interfaces. Worked on administration, invoices, transactional emails and a Next.js redesign, and contributed to the Laravel 10 to 12 upgrade. |
+| [UCD](https://www.ucd.ie/) · [UCC](https://www.ucc.ie/) · University of Galway | Built styleguide foundations, reusable components and Terminalfour templates, including Open Day modules and student-story layouts. |
+| Marine Institute | Developed WordPress/ACF components and editor controls, preserving existing content and addressing keyboard, focus and contrast findings. |
 
-Frontend contributions across a travel platform spanning content websites, booking checkout, booking management, gift vouchers, and travel-agent login, supported by a shared UI repository.
+## Technical toolkit
 
-**React · Next.js · TypeScript · SCSS · Tailwind CSS · Strapi**
+- **Application:** React, Next.js, TypeScript, JavaScript, Vue.js, HTML, CSS/Sass, Tailwind.
+- **Backend and data:** Node.js, Netlify Functions, PostgreSQL/Neon, SQL migrations, REST, GraphQL, PHP/Laravel.
+- **Platforms and delivery:** WordPress/ACF, Terminalfour, Algolia, Netlify, AWS Amplify, Git.
+- **Verification:** unit testing, Playwright, axe-core, responsive and cross-browser checks.
 
-- Implementing Outbounder designs across shared components and connected applications, including brand-specific typography, spacing, navigation, and responsive layouts.
-- Building and refining reusable headers, menus, holiday cards, image galleries, and form controls for multiple brands.
-- Improving booking and customer-service interfaces, including checkout price formatting, form validation presentation, and fixes for bookings with missing flight data.
-- Working with CMS-driven page components in a Strapi-backed content application.
-- Resolving mobile layout issues, including hero content overlapping the header in in-app browsers with short viewports.
-- Coordinating shared UI updates across the consuming applications through Git submodules.
+## Case studies and code
 
-### Other professional projects
-
-- **Matheson:** frontend work on a headless WordPress website using Next.js, React, TypeScript, GraphQL, and Algolia.
-- **Munster Bovine:** React frontend contributions to an Umbraco-integrated livestock catalogue, including API-driven search, responsive results, pagination, and profile-selection interfaces.
-- **Marine Institute - ongoing redevelopment:** contributions to a WordPress component system using ACF Blocks, with responsive UI implementation, accessibility refinements, and automated component checks.
-- **Merrion Gold:** Next.js and React frontend contributions covering commerce interfaces, price-chart integration, and accessibility improvements.
-- **Fine Software:** Vue shop and administration workflows covering accounts, payments, and licensing.
-- **UCD / UCC / University of Galway:** reusable frontend components and Terminalfour templates, including responsive navigation, progressive enhancement, and accessibility improvements.
-
-These were team projects. Most of my professional source code lives in private employer or client repositories.
-
-## What I bring
-
-- Translating detailed designs into reusable components across brands and CMS platforms.
-- Building API-driven search, catalogue, and booking interfaces.
-- Diagnosing browser, touch-input, responsive-layout, and print issues.
-- Maintaining established applications alongside newer React and Next.js projects.
+- [Travel Department / Outbounder](case-studies/travel-department.md) — shared UI, branding and mobile viewport debugging.
+- [Munster Bovine](case-studies/munster-bovine.md) — API-driven catalogue search and profile-selection interfaces.
+- **Fieldwork:** [Live demo](https://trotibal-fieldwork.netlify.app) · [Source](https://github.com/trotibal/short-demo). A React and TypeScript catalogue with fictional data, reusable components, SCSS and tests for filtering, sorting, pagination and keyboard interaction.
