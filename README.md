@@ -10,7 +10,7 @@ I use Claude and GPT daily for implementation and code investigation, supported 
 
 ## Featured project: Market Atlas
 
-**[market-atlas.net](https://market-atlas.net/)** — independently designed and developed stock and cryptocurrency analytics application, under active development.
+**[market-atlas.net](https://market-atlas.net/)**: independently designed and developed stock and cryptocurrency analytics application, under active development.
 
 I own the product decisions, frontend, backend services, database design, external integrations and deployment.
 
@@ -44,6 +44,6 @@ Delivered with employer and client teams. My responsibilities are described belo
 
 ## Case studies and code
 
-- [Travel Department / Outbounder](case-studies/travel-department.md) — shared UI, branding and mobile viewport debugging.
-- [Munster Bovine](case-studies/munster-bovine.md) — API-driven catalogue search and profile-selection interfaces.
+- [Travel Department / Outbounder](case-studies/travel-department.md): shared UI, branding and mobile viewport debugging.
+- [Munster Bovine](case-studies/munster-bovine.md): API-driven catalogue search and profile-selection interfaces.
 - **Fieldwork:** [Live demo](https://trotibal-fieldwork.netlify.app) · [Source](https://github.com/trotibal/short-demo). A React and TypeScript catalogue with fictional data, reusable components, SCSS and tests for filtering, sorting, pagination and keyboard interaction.
