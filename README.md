@@ -4,7 +4,7 @@
 
 Based in Romania · Available for remote B2B contracts
 
-[Portfolio](https://dragos-ilie.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/trotibal/) · [Market Atlas](https://market-atlas.net/)
+[Portfolio](https://dragos-ilie.vercel.app/) · [Portfolio source](https://github.com/trotibal/portfolio) · [LinkedIn](https://www.linkedin.com/in/trotibal/) · [Market Atlas](https://market-atlas.net/)
 
 ## About me
 
